@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Rooms | HotelSphere</title>
+
+<link rel="stylesheet" href="../css/dashboard.css">
+<link rel="stylesheet" href="../css/rooms.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<div class="logo">
+
+<h2>🏨 HotelSphere</h2>
+
+<p>Hotel Management</p>
+
+</div>
+
+<nav>
+
+<a href="dashboard.html">📊 Dashboard</a>
+<a href="reservations.html">📅 Reservations</a>
+<a href="guests.html">👥 Guests</a>
+<a href="rooms.html" class="active">🛏 Rooms</a>
+<a href="housekeeping.html">🧹 Housekeeping</a>
+<a href="staff.html">👨‍💼 Staff</a>
+<a href="payments.html">💳 Payments</a>
+<a href="reports.html">📈 Reports</a>
+<a href="settings.html">⚙ Settings</a>
+
+</nav>
+
+<button id="logoutBtn">Logout</button>
+
+</div>
+
+<div class="main">
+
+<header class="topbar">
+
+<div>
+
+<h1>Rooms</h1>
+
+<p>Manage hotel rooms and occupancy.</p>
+
+</div>
+
+<div class="top-right">
+
+<input
+type="text"
+id="roomSearch"
+class="search"
+placeholder="Search room...">
+
+</div>
+
+</header>
+
+<div class="rooms-grid" id="roomsGrid">
+
+</div>
+
+</div>
+
+<script src="../js/rooms.js"></script>
+
+<script>
+
+const user = JSON.parse(localStorage.getItem("user"));
+
+if(!user){
+
+window.location.href="login.html";
+
+}
+
+document.getElementById("logoutBtn").onclick=()=>{
+
+localStorage.removeItem("user");
+
+window.location.href="../index.html";
+
+}
+
+</script>
+
+</body>
+
+</html>

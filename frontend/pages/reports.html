@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HotelSphere | Reports</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/reports.css">
+
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <div class="logo">
+
+                <h2>HotelSphere</h2>
+                <span>Hotel Management</span>
+
+            </div>
+
+            <nav>
+
+                <a href="dashboard.html">📊 Dashboard</a>
+
+                <a href="reservations.html">📅 Reservations</a>
+
+                <a href="guests.html">👤 Guests</a>
+
+                <a href="rooms.html">🛏 Rooms</a>
+
+                <a href="housekeeping.html">🧹 Housekeeping</a>
+
+                <a href="staff.html">👥 Staff</a>
+
+                <a href="payments.html">💳 Payments</a>
+
+                <a href="reports.html" class="active">📈 Reports</a>
+
+                <a href="settings.html">⚙ Settings</a>
+
+                <a href="#" id="logoutBtn">🚪 Logout</a>
+
+            </nav>
+
+        </aside>
+
+        <!-- Main Content -->
+
+        <main class="content">
+
+            <!-- Header -->
+
+            <header class="topbar">
+
+                <div>
+
+                    <h1>Business Reports & Analytics</h1>
+
+                    <p>
+                        Monitor occupancy, revenue, financial performance and hotel operations.
+                    </p>
+
+                </div>
+
+                <div class="top-actions">
+
+                    <input
+                        type="text"
+                        placeholder="Search reports...">
+
+                    <button class="notification-btn">
+
+                        🔔
+
+                        <span class="badge">8</span>
+
+                    </button>
+
+                    <div class="profile">
+
+                        <div class="avatar">
+
+                            LN
+
+                        </div>
+
+                        <div>
+
+                            <h4>Luyanda Naso</h4>
+
+                            <span>Administrator</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+            <!-- KPI Cards -->
+
+            <section class="stats-grid">
+
+                <div class="card">
+
+                    <h2>92%</h2>
+
+                    <p>Occupancy Rate</p>
+
+                </div>
+
+                <div class="card success">
+
+                    <h2>R3.2M</h2>
+
+                    <p>Monthly Revenue</p>
+
+                </div>
+
+                <div class="card warning">
+
+                    <h2>4.9★</h2>
+
+                    <p>Guest Rating</p>
+
+                </div>
+
+                <div class="card danger">
+
+                    <h2>18</h2>
+
+                    <p>Maintenance Issues</p>
+
+                </div>
+
+                <div class="card info">
+
+                    <h2>128</h2>
+
+                    <p>Today's Check-ins</p>
+
+                </div>
+
+                <div class="card">
+
+                    <h2>117</h2>
+
+                    <p>Today's Check-outs</p>
+
+                </div>
+
+            </section>
+
+            <!-- Charts -->
+
+            <section class="main-grid">
+
+                <section class="panel">
+
+                    <div class="panel-header">
+
+                        <h2>Monthly Revenue</h2>
+
+                    </div>
+
+                    <canvas id="revenueChart"></canvas>
+
+                </section>
+
+                <section class="panel">
+
+                    <div class="panel-header">
+
+                        <h2>Weekly Occupancy</h2>
+
+                    </div>
+
+                    <canvas id="occupancyChart"></canvas>
+
+                </section>
+
+            </section>
+
+            <!-- Executive Reports -->
+
+            <section class="panel">
+
+                <div class="panel-header">
+
+                    <h2>Executive Reports</h2>
+
+                    <button class="generate-btn">
+
+                        Generate Report
+
+                    </button>
+
+                </div>
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Report</th>
+                            <th>Date</th>
+                            <th>Status</th>
+                            <th>Format</th>
+                            <th>Action</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+
+                            <td>Revenue Report</td>
+
+                            <td>Today</td>
+
+                            <td>
+
+                                <span class="status ready">
+
+                                    Ready
+
+                                </span>
+
+                            </td>
+
+                            <td>PDF</td>
+
+                            <td>
+
+                                <button>
+
+                                    Download
+
+                                </button>
+
+                            </td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>Occupancy Report</td>
+
+                            <td>Today</td>
+
+                            <td>
+
+                                <span class="status ready">
+
+                                    Ready
+
+                                </span>
+
+                            </td>
+
+                            <td>Excel</td>
+
+                            <td>
+
+                                <button>
+
+                                    Download
+
+                                </button>
+
+                            </td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>Staff Performance</td>
+
+                            <td>Yesterday</td>
+
+                            <td>
+
+                                <span class="status processing">
+
+                                    Processing
+
+                                </span>
+
+                            </td>
+
+                            <td>PDF</td>
+
+                            <td>
+
+                                <button>
+
+                                    View
+
+                                </button>
+
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </section>
+
+            <!-- Bottom Panels -->
+
+            <section class="main-grid">
+
+                <section class="panel">
+
+                    <div class="panel-header">
+
+                        <h2>Business Insights</h2>
+
+                    </div>
+
+                    <div class="activity">
+
+                        <div class="activity-item">
+
+                            📈 Revenue increased by 14%.
+
+                        </div>
+
+                        <div class="activity-item">
+
+                            🏨 Occupancy reached 92%.
+
+                        </div>
+
+                        <div class="activity-item">
+
+                            ⭐ Guest satisfaction increased this week.
+
+                        </div>
+
+                        <div class="activity-item">
+
+                            💰 Restaurant sales exceeded projections.
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <section class="panel">
+
+                    <div class="panel-header">
+
+                        <h2>Upcoming Reports</h2>
+
+                    </div>
+
+                    <div class="activity">
+
+                        <div class="activity-item">
+
+                            Monthly Financial Report
+
+                        </div>
+
+                        <div class="activity-item">
+
+                            Payroll Report
+
+                        </div>
+
+                        <div class="activity-item">
+
+                            Housekeeping Summary
+
+                        </div>
+
+                        <div class="activity-item">
+
+                            Maintenance Summary
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="../js/reports.js"></script>
+
+</body>
+
+</html>

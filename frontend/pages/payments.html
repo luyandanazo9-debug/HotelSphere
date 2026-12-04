@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HotelSphere | Payments</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/payments.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <h2>HotelSphere</h2>
+            <span>Hotel Management</span>
+
+        </div>
+
+        <nav>
+
+            <a href="dashboard.html">📊 Dashboard</a>
+            <a href="reservations.html">📅 Reservations</a>
+            <a href="guests.html">👤 Guests</a>
+            <a href="rooms.html">🛏 Rooms</a>
+            <a href="housekeeping.html">🧹 Housekeeping</a>
+            <a href="staff.html">👥 Staff</a>
+            <a href="payments.html" class="active">💳 Payments</a>
+            <a href="reports.html">📈 Reports</a>
+            <a href="settings.html">⚙ Settings</a>
+
+            <a href="#" id="logoutBtn">🚪 Logout</a>
+
+        </nav>
+
+    </aside>
+
+    <!-- Main Content -->
+
+    <main class="content">
+
+        <header class="topbar">
+
+            <div>
+
+                <h1>Payments & Finance</h1>
+
+                <p>
+                    Monitor transactions, invoices, revenue and payment activity.
+                </p>
+
+            </div>
+
+            <div class="top-actions">
+
+                <input
+                    type="text"
+                    placeholder="Search transaction or guest..."
+                >
+
+                <button class="notification-btn">
+
+                    🔔
+
+                    <span class="badge">5</span>
+
+                </button>
+
+                <div class="profile">
+
+                    <div class="avatar">
+                        LN
+                    </div>
+
+                    <div>
+
+                        <h4>Luyanda Naso</h4>
+
+                        <span>Administrator</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- Revenue Cards -->
+
+        <section class="stats-grid">
+
+            <div class="card revenue">
+
+                <h2>R124,580</h2>
+
+                <p>Today's Revenue</p>
+
+            </div>
+
+            <div class="card">
+
+                <h2>R812,900</h2>
+
+                <p>This Week</p>
+
+            </div>
+
+            <div class="card warning">
+
+                <h2>18</h2>
+
+                <p>Pending Payments</p>
+
+            </div>
+
+            <div class="card success">
+
+                <h2>342</h2>
+
+                <p>Completed Payments</p>
+
+            </div>
+
+            <div class="card danger">
+
+                <h2>6</h2>
+
+                <p>Refund Requests</p>
+
+            </div>
+
+            <div class="card info">
+
+                <h2>R48,600</h2>
+
+                <p>Outstanding Invoices</p>
+
+            </div>
+
+        </section>
+
+        <!-- Transactions -->
+
+        <section class="panel">
+
+            <div class="panel-header">
+
+                <h2>Recent Transactions</h2>
+
+                <button class="new-payment-btn">
+
+                    + New Payment
+
+                </button>
+
+            </div>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>ID</th>
+                        <th>Guest</th>
+                        <th>Room</th>
+                        <th>Amount</th>
+                        <th>Method</th>
+                        <th>Status</th>
+                        <th>Action</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>#1001</td>
+                        <td>John Smith</td>
+                        <td>304</td>
+                        <td>R3,250</td>
+                        <td>Visa</td>
+
+                        <td>
+
+                            <span class="status paid">
+
+                                Paid
+
+                            </span>
+
+                        </td>
+
+                        <td>
+
+                            <button>
+
+                                View
+
+                            </button>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>#1002</td>
+                        <td>Sarah Adams</td>
+                        <td>214</td>
+                        <td>R1,820</td>
+                        <td>Cash</td>
+
+                        <td>
+
+                            <span class="status pending">
+
+                                Pending
+
+                            </span>
+
+                        </td>
+
+                        <td>
+
+                            <button>
+
+                                View
+
+                            </button>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>#1003</td>
+                        <td>Emily Brown</td>
+                        <td>110</td>
+                        <td>R6,500</td>
+                        <td>Bank Transfer</td>
+
+                        <td>
+
+                            <span class="status refunded">
+
+                                Refunded
+
+                            </span>
+
+                        </td>
+
+                        <td>
+
+                            <button>
+
+                                View
+
+                            </button>
+
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <!-- Bottom Grid -->
+
+        <section class="main-grid">
+
+            <!-- Payment Methods -->
+
+            <section class="panel">
+
+                <div class="panel-header">
+
+                    <h2>Supported Payment Methods</h2>
+
+                </div>
+
+                <div class="payment-grid">
+
+                    <div class="method">💵 Cash</div>
+
+                    <div class="method">💳 Credit Card</div>
+
+                    <div class="method">💳 Debit Card</div>
+
+                    <div class="method">🏦 Bank Transfer</div>
+
+                    <div class="method">📱 Apple Pay</div>
+
+                    <div class="method">📱 Google Pay</div>
+
+                    <div class="method">📱 Samsung Pay</div>
+
+                    <div class="method">🔳 QR Code</div>
+
+                </div>
+
+            </section>
+
+            <!-- Alerts -->
+
+            <section class="panel">
+
+                <div class="panel-header">
+
+                    <h2>Payment Alerts</h2>
+
+                </div>
+
+                <div class="activity">
+
+                    <div class="activity-item">
+
+                        ✅ Room 302 payment received.
+
+                    </div>
+
+                    <div class="activity-item">
+
+                        ⚠ Card declined for Room 118.
+
+                    </div>
+
+                    <div class="activity-item">
+
+                        💰 Refund approved for Invoice #1003.
+
+                    </div>
+
+                    <div class="activity-item">
+
+                        📄 New invoice generated.
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </section>
+
+        <!-- Invoice Centre -->
+
+        <section class="panel">
+
+            <div class="panel-header">
+
+                <h2>Invoice Centre</h2>
+
+            </div>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Invoice</th>
+                        <th>Guest</th>
+                        <th>Total</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>INV-2201</td>
+
+                        <td>Michael Scott</td>
+
+                        <td>R5,800</td>
+
+                        <td>
+
+                            <span class="status paid">
+
+                                Paid
+
+                            </span>
+
+                        </td>
+
+                        <td>
+
+                            <button>Download</button>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>INV-2202</td>
+
+                        <td>Dwight Schrute</td>
+
+                        <td>R2,600</td>
+
+                        <td>
+
+                            <span class="status pending">
+
+                                Awaiting Payment
+
+                            </span>
+
+                        </td>
+
+                        <td>
+
+                            <button>Send</button>
+
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="../js/payments.js"></script>
+
+</body>
+</html>

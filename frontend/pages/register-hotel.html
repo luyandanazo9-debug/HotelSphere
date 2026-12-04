@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Register Your Hotel | HotelSphere</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <div class="logo">
+            <h2>🏨 HotelSphere</h2>
+        </div>
+
+        <div class="nav-actions">
+            <a href="../index.html" class="register-btn">
+                Home
+            </a>
+
+            <a href="login.html" class="login-btn">
+                Login
+            </a>
+        </div>
+
+    </nav>
+
+
+    <!-- REGISTER SECTION -->
+    <main class="register-page">
+
+        <div class="register-container">
+
+            <div class="register-header">
+
+                <span class="badge">
+                    HOTEL REGISTRATION
+                </span>
+
+                <h1>
+                    Register Your Hotel
+                </h1>
+
+                <p>
+                    Create your HotelSphere account and start managing
+                    your hotel from one powerful dashboard.
+                </p>
+
+            </div>
+
+
+            <!-- REGISTRATION FORM -->
+            <form id="hotelRegistrationForm" class="register-form">
+
+                <!-- HOTEL INFORMATION -->
+                <div class="form-section">
+
+                    <h2>Hotel Information</h2>
+
+                    <p class="section-description">
+                        Tell us about your hotel.
+                    </p>
+
+
+                    <div class="form-group">
+
+                        <label for="hotelName">
+                            Hotel Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="hotelName"
+                            name="hotelName"
+                            placeholder="e.g. Sunset Hotel"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+
+                            <label for="hotelEmail">
+                                Hotel Email
+                            </label>
+
+                            <input
+                                type="email"
+                                id="hotelEmail"
+                                name="hotelEmail"
+                                placeholder="hotel@example.com"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="hotelPhone">
+                                Phone Number
+                            </label>
+
+                            <input
+                                type="tel"
+                                id="hotelPhone"
+                                name="hotelPhone"
+                                placeholder="+27 00 000 0000"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+
+                            <label for="city">
+                                City
+                            </label>
+
+                            <input
+                                type="text"
+                                id="city"
+                                name="city"
+                                placeholder="e.g. Johannesburg"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="country">
+                                Country
+                            </label>
+
+                            <input
+                                type="text"
+                                id="country"
+                                name="country"
+                                placeholder="e.g. South Africa"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="hotelAddress">
+                            Hotel Address
+                        </label>
+
+                        <textarea
+                            id="hotelAddress"
+                            name="hotelAddress"
+                            rows="3"
+                            placeholder="Enter your hotel's full address"
+                            required
+                        ></textarea>
+
+                    </div>
+
+                </div>
+
+
+                <!-- HOTEL DETAILS -->
+                <div class="form-section">
+
+                    <h2>Hotel Details</h2>
+
+                    <p class="section-description">
+                        Give us some basic information about your property.
+                    </p>
+
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+
+                            <label for="hotelType">
+                                Hotel Type
+                            </label>
+
+                            <select
+                                id="hotelType"
+                                name="hotelType"
+                                required
+                            >
+
+                                <option value="">
+                                    Select hotel type
+                                </option>
+
+                                <option value="hotel">
+                                    Hotel
+                                </option>
+
+                                <option value="guesthouse">
+                                    Guesthouse
+                                </option>
+
+                                <option value="lodge">
+                                    Lodge
+                                </option>
+
+                                <option value="resort">
+                                    Resort
+                                </option>
+
+                                <option value="bnb">
+                                    Bed & Breakfast
+                                </option>
+
+                                <option value="other">
+                                    Other
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="roomCount">
+                                Number of Rooms
+                            </label>
+
+                            <input
+                                type="number"
+                                id="roomCount"
+                                name="roomCount"
+                                min="1"
+                                placeholder="e.g. 25"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- OWNER INFORMATION -->
+                <div class="form-section">
+
+                    <h2>Owner / Manager Account</h2>
+
+                    <p class="section-description">
+                        Create the account you will use to access HotelSphere.
+                    </p>
+
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+
+                            <label for="firstName">
+                                First Name
+                            </label>
+
+                            <input
+                                type="text"
+                                id="firstName"
+                                name="firstName"
+                                placeholder="First name"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="lastName">
+                                Last Name
+                            </label>
+
+                            <input
+                                type="text"
+                                id="lastName"
+                                name="lastName"
+                                placeholder="Last name"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            Account Email
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="you@example.com"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+
+                            <label for="password">
+                                Password
+                            </label>
+
+                            <input
+                                type="password"
+                                id="password"
+                                name="password"
+                                placeholder="Create a password"
+                                minlength="8"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="confirmPassword">
+                                Confirm Password
+                            </label>
+
+                            <input
+                                type="password"
+                                id="confirmPassword"
+                                name="confirmPassword"
+                                placeholder="Confirm your password"
+                                minlength="8"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- TERMS -->
+                <div class="terms">
+
+                    <label>
+
+                        <input
+                            type="checkbox"
+                            id="terms"
+                            name="terms"
+                            required
+                        >
+
+                        <span>
+                            I agree to the HotelSphere terms and conditions.
+                        </span>
+
+                    </label>
+
+                </div>
+
+
+                <!-- ERROR / SUCCESS MESSAGE -->
+                <div
+                    id="formMessage"
+                    class="form-message"
+                    style="display: none;"
+                ></div>
+
+
+                <!-- SUBMIT -->
+                <button
+                    type="submit"
+                    class="primary-btn register-submit"
+                >
+                    Register My Hotel
+                </button>
+
+
+                <p class="login-prompt">
+
+                    Already have a HotelSphere account?
+
+                    <a href="login.html">
+                        Login here
+                    </a>
+
+                </p>
+
+            </form>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2>🏨 HotelSphere</h2>
+
+        <p>
+            Smart hotel management made simple.
+        </p>
+
+        <div class="footer-links">
+
+            <a href="../index.html">
+                Home
+            </a>
+
+            <a href="../index.html#features">
+                Features
+            </a>
+
+            <a href="../index.html#contact">
+                Contact
+            </a>
+
+            <a href="login.html">
+                Login
+            </a>
+
+        </div>
+
+        <p>
+            © 2026 HotelSphere. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="../js/register-hotel.js"></script>
+
+</body>
+</html>

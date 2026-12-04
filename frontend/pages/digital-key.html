@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>HotelSphere | Digital Room Key</title>
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet"
+href="../css/digital-key.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<!-- ==========================
+Sidebar
+========================== -->
+
+<aside class="sidebar">
+
+<div class="logo">
+
+<h2>🏨 HotelSphere</h2>
+
+<span>Hotel Management</span>
+
+</div>
+
+<nav>
+
+<a href="dashboard.html">📊 Dashboard</a>
+
+<a href="reservations.html" class="active">📅 Reservations</a>
+
+<a href="guests.html">👤 Guests</a>
+
+<a href="rooms.html">🛏 Rooms</a>
+
+<a href="housekeeping.html">🧹 Housekeeping</a>
+
+<a href="staff.html">👥 Staff</a>
+
+<a href="payments.html">💳 Payments</a>
+
+<a href="reports.html">📈 Reports</a>
+
+<a href="settings.html">⚙ Settings</a>
+
+<a href="#" id="logoutBtn">🚪 Logout</a>
+
+</nav>
+
+</aside>
+
+<!-- ==========================
+Main Content
+========================== -->
+
+<main class="content">
+
+<header class="topbar">
+
+<div>
+
+<h1>Digital Room Key</h1>
+
+<p>
+
+Generate secure digital room keys for hotel guests.
+
+</p>
+
+</div>
+
+<div class="profile">
+
+<div class="avatar">
+
+LN
+
+</div>
+
+<div>
+
+<h4>Luyanda Naso</h4>
+
+<span>Administrator</span>
+
+</div>
+
+</div>
+
+</header>
+
+<!-- ==========================
+Main Grid
+========================== -->
+
+<section class="key-grid">
+
+<!-- Guest Information -->
+
+<div class="panel">
+
+<div class="panel-header">
+
+<h2>Guest Information</h2>
+
+</div>
+
+<div class="guest-card">
+
+<div class="guest-avatar">
+
+LN
+
+</div>
+
+<div>
+
+<h2 id="guestName">
+
+Loading...
+
+</h2>
+
+<p id="guestEmail">
+
+Loading guest...
+
+</p>
+
+</div>
+
+</div>
+
+<div class="info-grid">
+
+<div>
+
+<label>Reservation ID</label>
+
+<h3 id="reservationId">
+
+--
+
+</h3>
+
+</div>
+
+<div>
+
+<label>Room Number</label>
+
+<h3 id="roomNumber">
+
+--
+
+</h3>
+
+</div>
+
+<div>
+
+<label>Room Type</label>
+
+<h3 id="roomType">
+
+--
+
+</h3>
+
+</div>
+
+<div>
+
+<label>Check In</label>
+
+<h3 id="checkIn">
+
+--
+
+</h3>
+
+</div>
+
+<div>
+
+<label>Check Out</label>
+
+<h3 id="checkOut">
+
+--
+
+</h3>
+
+</div>
+
+<div>
+
+<label>Digital Key Status</label>
+
+<span
+id="keyStatus"
+class="status active">
+
+ACTIVE
+
+</span>
+
+</div>
+
+<div>
+
+<label>Key Expires In</label>
+
+<h3 id="timer">
+
+Loading...
+
+</h3>
+
+</div>
+
+<div>
+
+<label>Access Level</label>
+
+<h3>
+
+Full Guest Access
+
+</h3>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ==========================
+Digital Key Panel
+========================== -->
+
+<div class="panel">
+
+<div class="panel-header">
+
+<h2>Digital Room Key</h2>
+
+</div>
+
+<div class="qr-section">
+
+<img
+id="qrImage"
+src=""
+alt="Digital Room QR">
+
+<p id="keyId">
+
+Generating Secure Key...
+
+</p>
+
+<div class="status-row">
+
+<span
+id="keyStatus"
+class="status active">
+
+ACTIVE
+
+</span>
+
+</div>
+
+</div>
+
+<div class="button-grid">
+
+<button id="refreshBtn">
+
+🔄 Regenerate Key
+
+</button>
+
+<button id="downloadBtn">
+
+⬇ Download QR
+
+</button>
+
+<button id="emailBtn">
+
+📧 Email Guest
+
+</button>
+
+<button
+id="disableBtn"
+class="danger">
+
+🚫 Disable Key
+
+</button>
+
+</div>
+
+<hr>
+
+<div class="permissions">
+
+<h3>
+
+Access Permissions
+
+</h3>
+
+<div class="permission-list">
+
+<div class="permission">
+
+<span>🚪</span>
+
+<p>Guest Room Access</p>
+
+</div>
+
+<div class="permission">
+
+<span>🛗</span>
+
+<p>Elevator Access</p>
+
+</div>
+
+<div class="permission">
+
+<span>🏊</span>
+
+<p>Swimming Pool</p>
+
+</div>
+
+<div class="permission">
+
+<span>🏋️</span>
+
+<p>Fitness Centre</p>
+
+</div>
+
+<div class="permission">
+
+<span>🍽</span>
+
+<p>Restaurant Access</p>
+
+</div>
+
+<div class="permission">
+
+<span>🚗</span>
+
+<p>Parking Garage</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ==========================
+Access History
+========================== -->
+
+<div class="panel">
+
+<div class="panel-header">
+
+<h2>Access History</h2>
+
+</div>
+
+<div
+id="accessHistory"
+class="history">
+
+</div>
+
+</div>
+
+<!-- ==========================
+Security Information
+========================== -->
+
+<div class="panel">
+
+<div class="panel-header">
+
+<h2>Security Information</h2>
+
+</div>
+
+<div class="security-info">
+
+<div class="info-row">
+
+<strong>Encryption</strong>
+
+<span>AES-256 Secure Token</span>
+
+</div>
+
+<div class="info-row">
+
+<strong>Authentication</strong>
+
+<span>QR + Hotel Verification</span>
+
+</div>
+
+<div class="info-row">
+
+<strong>Key Type</strong>
+
+<span>Dynamic Digital Key</span>
+
+</div>
+
+<div class="info-row">
+
+<strong>Device</strong>
+
+<span>HotelSphere Mobile Access</span>
+
+</div>
+
+<div class="info-row">
+
+<strong>Last Updated</strong>
+
+<span id="lastUpdated">
+
+Just Now
+
+</span>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ==========================
+Digital Key Notice
+========================== -->
+
+<div class="panel">
+
+<div class="panel-header">
+
+<h2>Important Information</h2>
+
+</div>
+
+<div class="notice">
+
+<p>
+
+🔑 This digital key is unique to the guest and reservation.
+
+</p>
+
+<p>
+
+📱 Guests can scan the QR code at compatible hotel doors.
+
+</p>
+
+<p>
+
+⏳ The key automatically expires after the reservation ends.
+
+</p>
+
+<p>
+
+🚫 Reception can revoke or regenerate this key at any time.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+</div>
+
+<script src="../js/digital-key.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,256 @@
+/* ===========================================
+   Reservation Toolbar
+=========================================== */
+
+.reservation-toolbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:15px;
+margin-bottom:25px;
+flex-wrap:wrap;
+}
+
+.primary-btn{
+background:#2563eb;
+color:white;
+border:none;
+padding:13px 22px;
+border-radius:10px;
+cursor:pointer;
+font-weight:600;
+transition:.3s;
+}
+
+.primary-btn:hover{
+background:#1d4ed8;
+}
+
+.secondary-btn{
+background:white;
+border:none;
+padding:13px 22px;
+border-radius:10px;
+cursor:pointer;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.secondary-btn:hover{
+transform:translateY(-2px);
+}
+
+/* ===========================================
+   Table
+=========================================== */
+
+#reservationTable{
+width:100%;
+border-collapse:collapse;
+margin-top:10px;
+}
+
+#reservationTable th{
+background:#2563eb;
+color:white;
+padding:15px;
+text-align:left;
+font-size:14px;
+}
+
+#reservationTable td{
+padding:15px;
+border-bottom:1px solid #e5e7eb;
+font-size:14px;
+}
+
+#reservationTable tbody tr:hover{
+background:#f8fafc;
+}
+
+/* ===========================================
+   Status Badges
+=========================================== */
+
+.badge{
+padding:6px 12px;
+border-radius:30px;
+font-size:12px;
+font-weight:600;
+display:inline-block;
+}
+
+.success{
+background:#dcfce7;
+color:#15803d;
+}
+
+.warning{
+background:#fef3c7;
+color:#b45309;
+}
+
+.danger{
+background:#fee2e2;
+color:#dc2626;
+}
+
+.info{
+background:#dbeafe;
+color:#1d4ed8;
+}
+
+/* ===========================================
+   Modal
+=========================================== */
+
+.modal{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(15,23,42,.75);
+justify-content:center;
+align-items:center;
+z-index:999;
+padding:20px;
+}
+
+.modal-content{
+background:white;
+width:900px;
+max-width:100%;
+border-radius:20px;
+padding:35px;
+box-shadow:0 20px 40px rgba(0,0,0,.25);
+position:relative;
+animation:popup .25s ease;
+}
+
+@keyframes popup{
+
+from{
+
+transform:scale(.9);
+opacity:0;
+
+}
+
+to{
+
+transform:scale(1);
+opacity:1;
+
+}
+
+}
+
+#closeModal{
+position:absolute;
+right:25px;
+top:20px;
+font-size:30px;
+cursor:pointer;
+font-weight:bold;
+color:#64748b;
+}
+
+#closeModal:hover{
+color:#dc2626;
+}
+
+/* ===========================================
+   Form
+=========================================== */
+
+#reservationForm{
+margin-top:20px;
+}
+
+.form-grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:20px;
+}
+
+.form-grid div{
+display:flex;
+flex-direction:column;
+}
+
+.form-grid label{
+margin-bottom:8px;
+font-size:14px;
+font-weight:600;
+color:#334155;
+}
+
+.form-grid input,
+.form-grid select{
+padding:12px;
+border:1px solid #cbd5e1;
+border-radius:10px;
+font-size:14px;
+outline:none;
+transition:.3s;
+}
+
+.form-grid input:focus,
+.form-grid select:focus{
+border-color:#2563eb;
+}
+
+.save-btn{
+margin-top:30px;
+width:100%;
+padding:16px;
+border:none;
+border-radius:12px;
+background:#2563eb;
+color:white;
+font-size:16px;
+font-weight:600;
+cursor:pointer;
+transition:.3s;
+}
+
+.save-btn:hover{
+background:#1d4ed8;
+}
+
+/* ===========================================
+   Readonly Fields
+=========================================== */
+
+input[readonly]{
+background:#f1f5f9;
+font-weight:600;
+}
+
+/* ===========================================
+   Responsive
+=========================================== */
+
+@media(max-width:900px){
+
+.form-grid{
+grid-template-columns:1fr;
+}
+
+.modal-content{
+padding:25px;
+}
+
+.reservation-toolbar{
+flex-direction:column;
+align-items:stretch;
+}
+
+.primary-btn,
+.secondary-btn{
+width:100%;
+}
+
+}

@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Guests | HotelSphere</title>
+
+<link rel="stylesheet" href="../css/dashboard.css">
+<link rel="stylesheet" href="../css/guests.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<div class="logo">
+<h2>🏨 HotelSphere</h2>
+<p>Hotel Management</p>
+</div>
+
+<nav>
+
+<a href="dashboard.html">📊 Dashboard</a>
+
+<a href="reservations.html">📅 Reservations</a>
+
+<a href="guests.html" class="active">👥 Guests</a>
+
+<a href="rooms.html">🛏 Rooms</a>
+
+<a href="housekeeping.html">🧹 Housekeeping</a>
+
+<a href="staff.html">👨‍💼 Staff</a>
+
+<a href="payments.html">💳 Payments</a>
+
+<a href="reports.html">📈 Reports</a>
+
+<a href="settings.html">⚙ Settings</a>
+
+</nav>
+
+<button id="logoutBtn">Logout</button>
+
+</div>
+
+<div class="main">
+
+<header class="topbar">
+
+<div>
+
+<h1>Guests</h1>
+
+<p>Manage all hotel guests.</p>
+
+</div>
+
+<div class="top-right">
+
+<input
+type="text"
+id="guestSearch"
+class="search"
+placeholder="Search guest...">
+
+</div>
+
+</header>
+
+<div class="guest-toolbar">
+
+<button class="primary-btn">
+
++ Add Guest
+
+</button>
+
+<button class="secondary-btn">
+
+Filter
+
+</button>
+
+<button class="secondary-btn">
+
+Export
+
+</button>
+
+</div>
+
+<div class="panel">
+
+<table id="guestTable">
+
+<thead>
+
+<tr>
+
+<th>Guest ID</th>
+
+<th>Name</th>
+
+<th>Email</th>
+
+<th>Phone</th>
+
+<th>Nationality</th>
+
+<th>Room</th>
+
+<th>VIP</th>
+
+<th>Status</th>
+
+<th>Actions</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>GST-1001</td>
+
+<td>John Smith</td>
+
+<td>john@email.com</td>
+
+<td>0712345678</td>
+
+<td>South Africa</td>
+
+<td>204</td>
+
+<td><span class="vip">YES</span></td>
+
+<td><span class="badge success">Checked In</span></td>
+
+<td>
+
+<button class="action view">View</button>
+
+<button class="action edit">Edit</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>GST-1002</td>
+
+<td>Sarah Jones</td>
+
+<td>sarah@email.com</td>
+
+<td>0725551122</td>
+
+<td>United Kingdom</td>
+
+<td>118</td>
+
+<td>No</td>
+
+<td><span class="badge warning">Reserved</span></td>
+
+<td>
+
+<button class="action view">View</button>
+
+<button class="action edit">Edit</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>GST-1003</td>
+
+<td>Michael Brown</td>
+
+<td>michael@email.com</td>
+
+<td>0739988111</td>
+
+<td>Canada</td>
+
+<td>501</td>
+
+<td>No</td>
+
+<td><span class="badge danger">Checked Out</span></td>
+
+<td>
+
+<button class="action view">View</button>
+
+<button class="action edit">Edit</button>
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+<script src="../js/guests.js"></script>
+
+<script>
+
+const user = JSON.parse(localStorage.getItem("user"));
+
+if(!user){
+
+window.location.href="login.html";
+
+}
+
+document.getElementById("logoutBtn").onclick=()=>{
+
+localStorage.removeItem("user");
+
+window.location.href="../index.html";
+
+}
+
+</script>
+
+</body>
+
+</html>

@@ -1,0 +1,1082 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="HotelSphere - Find and book your perfect hotel stay."
+    >
+
+    <title>HotelSphere | Find Your Perfect Stay</title>
+
+    <!-- Google Font -->
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         NAVIGATION
+    ====================================================== -->
+
+    <header class="navbar">
+
+        <div class="container navbar-content">
+
+
+            <!-- Logo -->
+
+            <a href="index.html" class="logo">
+
+                <span class="logo-icon">
+                    H
+                </span>
+
+                <span class="logo-text">
+                    Hotel<span>Sphere</span>
+                </span>
+
+            </a>
+
+
+            <!-- Navigation -->
+
+            <nav class="nav-links">
+
+                <a href="#stays">
+                    Stays
+                </a>
+
+                <a href="#destinations">
+                    Destinations
+                </a>
+
+                <a href="#deals">
+                    Deals
+                </a>
+
+                <a href="#about">
+                    About
+                </a>
+
+            </nav>
+
+
+            <!-- Navigation Actions -->
+
+            <div class="nav-actions">
+
+                <a
+                    href="#"
+                    class="nav-link"
+                >
+                    My Bookings
+                </a>
+
+                <a
+                    href="#login"
+                    class="btn btn-outline"
+                >
+                    Sign In
+                </a>
+
+                <a
+                    href="#register"
+                    class="btn btn-primary"
+                >
+                    Sign Up
+                </a>
+
+            </div>
+
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =====================================================
+         MAIN
+    ====================================================== -->
+
+    <main>
+
+
+        <!-- =================================================
+             HERO
+        ================================================== -->
+
+        <section class="hero">
+
+            <div class="container hero-content">
+
+
+                <div class="hero-text">
+
+                    <span class="hero-badge">
+                        Your next stay starts here
+                    </span>
+
+
+                    <h1>
+                        Find your
+                        <span>perfect stay.</span>
+                    </h1>
+
+
+                    <p>
+                        Discover comfortable hotels, beautiful rooms
+                        and great prices. Search, compare and book your
+                        next stay with HotelSphere.
+                    </p>
+
+                </div>
+
+
+                <!-- =================================================
+                     BOOKING SEARCH
+                ================================================== -->
+
+                <div class="booking-search">
+
+                    <div class="search-item">
+
+                        <label for="destination">
+                            Where are you going?
+                        </label>
+
+                        <div class="search-input">
+
+                            <span class="search-icon">
+                                📍
+                            </span>
+
+                            <input
+                                type="text"
+                                id="destination"
+                                placeholder="City or hotel"
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="search-item">
+
+                        <label for="checkin">
+                            Check-in
+                        </label>
+
+                        <div class="search-input">
+
+                            <span class="search-icon">
+                                📅
+                            </span>
+
+                            <input
+                                type="date"
+                                id="checkin"
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="search-item">
+
+                        <label for="checkout">
+                            Check-out
+                        </label>
+
+                        <div class="search-input">
+
+                            <span class="search-icon">
+                                📅
+                            </span>
+
+                            <input
+                                type="date"
+                                id="checkout"
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="search-item">
+
+                        <label for="guests">
+                            Guests
+                        </label>
+
+                        <div class="search-input">
+
+                            <span class="search-icon">
+                                👥
+                            </span>
+
+                            <select id="guests">
+
+                                <option value="1">
+                                    1 Guest
+                                </option>
+
+                                <option value="2" selected>
+                                    2 Guests
+                                </option>
+
+                                <option value="3">
+                                    3 Guests
+                                </option>
+
+                                <option value="4">
+                                    4 Guests
+                                </option>
+
+                                <option value="5">
+                                    5 Guests
+                                </option>
+
+                                <option value="6">
+                                    6+ Guests
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+                    <button
+                        type="button"
+                        class="search-button"
+                        id="searchButton"
+                    >
+                        Search
+                    </button>
+
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             POPULAR DESTINATIONS
+        ====================================================== -->
+
+        <section
+            class="destinations"
+            id="destinations"
+        >
+
+            <div class="container">
+
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <span class="section-label">
+                            Explore
+                        </span>
+
+                        <h2>
+                            Popular destinations
+                        </h2>
+
+                    </div>
+
+
+                    <a href="#" class="view-all">
+                        View all →
+                    </a>
+
+                </div>
+
+
+
+                <div class="destination-grid">
+
+
+                    <a href="#" class="destination-card">
+
+                        <div class="destination-image johannesburg">
+
+                            <div class="destination-overlay">
+
+                                <h3>
+                                    Johannesburg
+                                </h3>
+
+                                <span>
+                                    South Africa
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </a>
+
+
+
+                    <a href="#" class="destination-card">
+
+                        <div class="destination-image cape-town">
+
+                            <div class="destination-overlay">
+
+                                <h3>
+                                    Cape Town
+                                </h3>
+
+                                <span>
+                                    South Africa
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </a>
+
+
+
+                    <a href="#" class="destination-card">
+
+                        <div class="destination-image durban">
+
+                            <div class="destination-overlay">
+
+                                <h3>
+                                    Durban
+                                </h3>
+
+                                <span>
+                                    South Africa
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </a>
+
+
+
+                    <a href="#" class="destination-card">
+
+                        <div class="destination-image pretoria">
+
+                            <div class="destination-overlay">
+
+                                <h3>
+                                    Pretoria
+                                </h3>
+
+                                <span>
+                                    South Africa
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </a>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             FEATURED HOTELS
+        ====================================================== -->
+
+        <section
+            class="featured"
+            id="stays"
+        >
+
+            <div class="container">
+
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <span class="section-label">
+                            HotelSphere stays
+                        </span>
+
+                        <h2>
+                            Featured hotels
+                        </h2>
+
+                    </div>
+
+
+                    <a href="#" class="view-all">
+                        View all hotels →
+                    </a>
+
+                </div>
+
+
+
+                <div class="hotel-grid">
+
+
+                    <!-- Hotel 1 -->
+
+                    <article class="hotel-card">
+
+                        <div class="hotel-image hotel-one">
+
+                            <span class="hotel-badge">
+                                Popular
+                            </span>
+
+                            <button
+                                class="favorite-button"
+                                type="button"
+                                aria-label="Add hotel to favorites"
+                            >
+                                ♡
+                            </button>
+
+                        </div>
+
+
+                        <div class="hotel-info">
+
+                            <div class="hotel-location">
+                                Johannesburg, South Africa
+                            </div>
+
+                            <h3>
+                                The Royal Johannesburg
+                            </h3>
+
+
+                            <div class="hotel-rating">
+
+                                <span class="rating">
+                                    ★ 4.8
+                                </span>
+
+                                <span>
+                                    326 reviews
+                                </span>
+
+                            </div>
+
+
+                            <div class="hotel-bottom">
+
+                                <div class="hotel-price">
+
+                                    <strong>
+                                        R1,250
+                                    </strong>
+
+                                    <span>
+                                        / night
+                                    </span>
+
+                                </div>
+
+
+                                <a
+                                    href="#"
+                                    class="hotel-button"
+                                >
+                                    View rooms
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <!-- Hotel 2 -->
+
+                    <article class="hotel-card">
+
+                        <div class="hotel-image hotel-two">
+
+                            <span class="hotel-badge">
+                                Great value
+                            </span>
+
+                            <button
+                                class="favorite-button"
+                                type="button"
+                                aria-label="Add hotel to favorites"
+                            >
+                                ♡
+                            </button>
+
+                        </div>
+
+
+                        <div class="hotel-info">
+
+                            <div class="hotel-location">
+                                Cape Town, South Africa
+                            </div>
+
+                            <h3>
+                                Cape View Hotel
+                            </h3>
+
+
+                            <div class="hotel-rating">
+
+                                <span class="rating">
+                                    ★ 4.7
+                                </span>
+
+                                <span>
+                                    281 reviews
+                                </span>
+
+                            </div>
+
+
+                            <div class="hotel-bottom">
+
+                                <div class="hotel-price">
+
+                                    <strong>
+                                        R1,480
+                                    </strong>
+
+                                    <span>
+                                        / night
+                                    </span>
+
+                                </div>
+
+
+                                <a
+                                    href="#"
+                                    class="hotel-button"
+                                >
+                                    View rooms
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <!-- Hotel 3 -->
+
+                    <article class="hotel-card">
+
+                        <div class="hotel-image hotel-three">
+
+                            <span class="hotel-badge">
+                                Luxury
+                            </span>
+
+                            <button
+                                class="favorite-button"
+                                type="button"
+                                aria-label="Add hotel to favorites"
+                            >
+                                ♡
+                            </button>
+
+                        </div>
+
+
+                        <div class="hotel-info">
+
+                            <div class="hotel-location">
+                                Durban, South Africa
+                            </div>
+
+                            <h3>
+                                Ocean Breeze Resort
+                            </h3>
+
+
+                            <div class="hotel-rating">
+
+                                <span class="rating">
+                                    ★ 4.9
+                                </span>
+
+                                <span>
+                                    412 reviews
+                                </span>
+
+                            </div>
+
+
+                            <div class="hotel-bottom">
+
+                                <div class="hotel-price">
+
+                                    <strong>
+                                        R1,750
+                                    </strong>
+
+                                    <span>
+                                        / night
+                                    </span>
+
+                                </div>
+
+
+                                <a
+                                    href="#"
+                                    class="hotel-button"
+                                >
+                                    View rooms
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             DEAL
+        ====================================================== -->
+
+        <section
+            class="deal-section"
+            id="deals"
+        >
+
+            <div class="container">
+
+                <div class="deal-card">
+
+
+                    <div class="deal-content">
+
+                        <span class="section-label">
+                            HotelSphere Deals
+                        </span>
+
+                        <h2>
+                            Make your next trip
+                            <span>more affordable.</span>
+                        </h2>
+
+                        <p>
+                            Discover selected stays with special
+                            prices and limited-time offers.
+                        </p>
+
+                        <a
+                            href="#"
+                            class="btn btn-primary btn-large"
+                        >
+                            Explore deals
+                        </a>
+
+                    </div>
+
+
+                    <div class="deal-decoration">
+
+                        <div class="deal-circle circle-one"></div>
+
+                        <div class="deal-circle circle-two"></div>
+
+                        <div class="deal-card-small">
+
+                            <span>
+                                Special offer
+                            </span>
+
+                            <strong>
+                                Up to 25% OFF
+                            </strong>
+
+                            <small>
+                                Selected stays
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             WHY HOTELSPHERE
+        ====================================================== -->
+
+        <section
+            class="why-section"
+            id="about"
+        >
+
+            <div class="container">
+
+
+                <div class="section-heading centered">
+
+                    <span class="section-label">
+                        Why HotelSphere
+                    </span>
+
+                    <h2>
+                        Booking made simple
+                    </h2>
+
+                    <p>
+                        Everything you need to find and book
+                        your next stay in one place.
+                    </p>
+
+                </div>
+
+
+
+                <div class="why-grid">
+
+
+                    <div class="why-card">
+
+                        <div class="why-icon">
+                            🔎
+                        </div>
+
+                        <h3>
+                            Easy search
+                        </h3>
+
+                        <p>
+                            Find hotels by destination, dates,
+                            guests and preferences.
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="why-card">
+
+                        <div class="why-icon">
+                            💰
+                        </div>
+
+                        <h3>
+                            Great prices
+                        </h3>
+
+                        <p>
+                            Compare available stays and find
+                            options that fit your budget.
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="why-card">
+
+                        <div class="why-icon">
+                            🔒
+                        </div>
+
+                        <h3>
+                            Secure booking
+                        </h3>
+
+                        <p>
+                            Your booking information is handled
+                            securely from reservation to check-in.
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="why-card">
+
+                        <div class="why-icon">
+                            📱
+                        </div>
+
+                        <h3>
+                            Digital confirmation
+                        </h3>
+
+                        <p>
+                            Keep your reservation details
+                            available whenever you need them.
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             NEWSLETTER
+        ====================================================== -->
+
+        <section class="newsletter">
+
+            <div class="container">
+
+                <div class="newsletter-content">
+
+                    <div>
+
+                        <span class="section-label">
+                            Stay in the loop
+                        </span>
+
+                        <h2>
+                            Get the latest HotelSphere deals
+                        </h2>
+
+                        <p>
+                            Receive travel inspiration and
+                            special offers in your inbox.
+                        </p>
+
+                    </div>
+
+
+                    <form
+                        class="newsletter-form"
+                        id="newsletterForm"
+                    >
+
+                        <input
+                            type="email"
+                            id="newsletterEmail"
+                            placeholder="Your email address"
+                            required
+                        >
+
+                        <button
+                            type="submit"
+                            class="btn btn-primary"
+                        >
+                            Subscribe
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+
+            <div class="footer-brand">
+
+                <a
+                    href="index.html"
+                    class="logo"
+                >
+
+                    <span class="logo-icon">
+                        H
+                    </span>
+
+                    <span class="logo-text">
+                        Hotel<span>Sphere</span>
+                    </span>
+
+                </a>
+
+
+                <p>
+                    Find your perfect stay.
+                    Book with confidence.
+                </p>
+
+            </div>
+
+
+
+            <div class="footer-column">
+
+                <h4>
+                    Explore
+                </h4>
+
+                <a href="#stays">
+                    Hotels
+                </a>
+
+                <a href="#destinations">
+                    Destinations
+                </a>
+
+                <a href="#deals">
+                    Deals
+                </a>
+
+            </div>
+
+
+
+            <div class="footer-column">
+
+                <h4>
+                    Account
+                </h4>
+
+                <a href="#login">
+                    Sign in
+                </a>
+
+                <a href="#register">
+                    Create account
+                </a>
+
+                <a href="#">
+                    My bookings
+                </a>
+
+            </div>
+
+
+
+            <div class="footer-column">
+
+                <h4>
+                    Help
+                </h4>
+
+                <a href="#">
+                    Help Center
+                </a>
+
+                <a href="#">
+                    Contact us
+                </a>
+
+                <a href="#">
+                    Terms & Privacy
+                </a>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="container footer-bottom">
+
+            <p>
+                © 2026 HotelSphere. All rights reserved.
+            </p>
+
+            <p>
+                Made for better stays.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
+```

@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HotelSphere | Housekeeping</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/housekeeping.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- ===========================
+            SIDEBAR
+    ============================ -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h2>HotelSphere</h2>
+            <span>Hotel Management</span>
+        </div>
+
+        <nav>
+
+            <a href="dashboard.html">
+                📊 Dashboard
+            </a>
+
+            <a href="reservations.html">
+                📅 Reservations
+            </a>
+
+            <a href="guests.html">
+                👤 Guests
+            </a>
+
+            <a href="rooms.html">
+                🛏 Rooms
+            </a>
+
+            <a href="housekeeping.html" class="active">
+                🧹 Housekeeping
+            </a>
+
+            <a href="staff.html">
+                👥 Staff
+            </a>
+
+            <a href="payments.html">
+                💳 Payments
+            </a>
+
+            <a href="reports.html">
+                📈 Reports
+            </a>
+
+            <a href="settings.html">
+                ⚙ Settings
+            </a>
+
+            <a href="#" id="logoutBtn">
+                🚪 Logout
+            </a>
+
+        </nav>
+
+    </aside>
+
+    <!-- ===========================
+            MAIN CONTENT
+    ============================ -->
+
+    <main class="content">
+
+        <!-- Header -->
+
+        <header class="topbar">
+
+            <div>
+
+                <h1>Housekeeping Operations</h1>
+
+                <p>
+                    Monitor room cleaning, room service requests and maintenance.
+                </p>
+
+            </div>
+
+            <div class="top-actions">
+
+                <input
+                    type="text"
+                    placeholder="Search room or guest..."
+                >
+
+                <button class="notification-btn">
+                    🔔
+                    <span class="badge">4</span>
+                </button>
+
+                <div class="profile">
+
+                    <div class="avatar">
+                        LN
+                    </div>
+
+                    <div>
+
+                        <h4>Luyanda Naso</h4>
+
+                        <span>Administrator</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- Statistics -->
+
+        <section class="stats-grid">
+
+            <div class="card">
+                <h2>96</h2>
+                <p>Clean Rooms</p>
+            </div>
+
+            <div class="card warning">
+                <h2>18</h2>
+                <p>Currently Cleaning</p>
+            </div>
+
+            <div class="card danger">
+                <h2>9</h2>
+                <p>Dirty Rooms</p>
+            </div>
+
+            <div class="card info">
+                <h2 id="requestCount">4</h2>
+                <p>Room Service Requests</p>
+            </div>
+
+        </section>
+
+        <!-- Main Grid -->
+
+        <section class="main-grid">
+
+            <!-- Cleaning Queue -->
+
+            <section class="panel">
+
+                <div class="panel-header">
+
+                    <h2>Cleaning Queue</h2>
+
+                </div>
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Room</th>
+                            <th>Status</th>
+                            <th>Staff</th>
+                            <th>Action</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+
+                            <td>101</td>
+
+                            <td>
+                                <span class="status dirty">
+                                    Dirty
+                                </span>
+                            </td>
+
+                            <td>Sarah</td>
+
+                            <td>
+                                <button>Start</button>
+                            </td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>208</td>
+
+                            <td>
+                                <span class="status cleaning">
+                                    Cleaning
+                                </span>
+                            </td>
+
+                            <td>David</td>
+
+                            <td>
+                                <button>View</button>
+                            </td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>315</td>
+
+                            <td>
+                                <span class="status ready">
+                                    Ready
+                                </span>
+                            </td>
+
+                            <td>Emily</td>
+
+                            <td>
+                                <button>Inspect</button>
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </section>
+
+            <!-- Live Activity -->
+
+            <section class="panel">
+
+                <div class="panel-header">
+
+                    <h2>Live Activity</h2>
+
+                </div>
+
+                <div class="activity">
+
+                    <div class="activity-item">
+
+                        <strong>09:12</strong>
+
+                        Sarah started cleaning Room 102
+
+                    </div>
+
+                    <div class="activity-item">
+
+                        <strong>09:16</strong>
+
+                        Room 304 requested towels
+
+                    </div>
+
+                    <div class="activity-item">
+
+                        <strong>09:20</strong>
+
+                        Room 215 marked clean
+
+                    </div>
+
+                    <div class="activity-item">
+
+                        <strong>09:24</strong>
+
+                        Maintenance assigned to Room 508
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </section>
+
+        <!-- Room Service Alerts -->
+
+        <section class="panel">
+
+            <div class="panel-header">
+
+                <h2>Live Room Service Alerts</h2>
+
+            </div>
+
+            <div class="alerts" id="alertsContainer">
+
+                <div class="alert-card">
+
+                    <div>
+
+                        <h3>🛎 Room 304</h3>
+
+                        <p>Guest requests extra towels.</p>
+
+                        <small>High Priority • 2 min ago</small>
+
+                    </div>
+
+                    <div class="buttons">
+
+                        <button class="accept-btn">
+                            Accept
+                        </button>
+
+                        <button class="complete-btn">
+                            Complete
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <div class="alert-card">
+
+                    <div>
+
+                        <h3>🛎 Room 118</h3>
+
+                        <p>Need bottled water and coffee.</p>
+
+                        <small>Medium Priority • 8 min ago</small>
+
+                    </div>
+
+                    <div class="buttons">
+
+                        <button class="accept-btn">
+                            Accept
+                        </button>
+
+                        <button class="complete-btn">
+                            Complete
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Room Status Grid -->
+
+        <section class="panel">
+
+            <div class="panel-header">
+
+                <h2>Room Status Overview</h2>
+
+            </div>
+
+            <div class="room-grid">
+
+                <div class="room clean">101</div>
+                <div class="room dirty">102</div>
+                <div class="room cleaning">103</div>
+                <div class="room clean">104</div>
+
+                <div class="room clean">201</div>
+                <div class="room service">202</div>
+                <div class="room dirty">203</div>
+                <div class="room cleaning">204</div>
+
+                <div class="room clean">301</div>
+                <div class="room clean">302</div>
+                <div class="room service">303</div>
+                <div class="room dirty">304</div>
+
+            </div>
+
+        </section>
+
+        <!-- Maintenance -->
+
+        <section class="panel">
+
+            <div class="panel-header">
+
+                <h2>Maintenance Alerts</h2>
+
+            </div>
+
+            <ul class="maintenance-list">
+
+                <li>⚠ Room 501 - Air conditioner malfunction</li>
+
+                <li>⚠ Room 214 - Bathroom leak</li>
+
+                <li>⚠ Room 405 - Television not working</li>
+
+            </ul>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="../js/housekeeping.js"></script>
+
+</body>
+</html>

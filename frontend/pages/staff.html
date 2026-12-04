@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HotelSphere | Staff</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/staff.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h2>HotelSphere</h2>
+            <span>Hotel Management</span>
+        </div>
+
+        <nav>
+
+            <a href="dashboard.html">📊 Dashboard</a>
+
+            <a href="reservations.html">📅 Reservations</a>
+
+            <a href="guests.html">👤 Guests</a>
+
+            <a href="rooms.html">🛏 Rooms</a>
+
+            <a href="housekeeping.html">🧹 Housekeeping</a>
+
+            <a href="staff.html" class="active">👥 Staff</a>
+
+            <a href="payments.html">💳 Payments</a>
+
+            <a href="reports.html">📈 Reports</a>
+
+            <a href="settings.html">⚙ Settings</a>
+
+            <a href="#" id="logoutBtn">🚪 Logout</a>
+
+        </nav>
+
+    </aside>
+
+    <!-- Main -->
+
+    <main class="content">
+
+        <header class="topbar">
+
+            <div>
+
+                <h1>Staff Management</h1>
+
+                <p>Manage hotel employees, schedules and departments.</p>
+
+            </div>
+
+            <div class="top-actions">
+
+                <input
+                    type="text"
+                    placeholder="Search employee..."
+                >
+
+                <button class="notification-btn">
+                    🔔
+                    <span class="badge">3</span>
+                </button>
+
+                <div class="profile">
+
+                    <div class="avatar">LN</div>
+
+                    <div>
+
+                        <h4>Luyanda Naso</h4>
+
+                        <span>Administrator</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- Statistics -->
+
+        <section class="stats-grid">
+
+            <div class="card">
+                <h2>84</h2>
+                <p>Total Staff</p>
+            </div>
+
+            <div class="card success">
+                <h2>67</h2>
+                <p>Currently On Duty</p>
+            </div>
+
+            <div class="card warning">
+                <h2>9</h2>
+                <p>On Leave</p>
+            </div>
+
+            <div class="card danger">
+                <h2>8</h2>
+                <p>Off Duty</p>
+            </div>
+
+        </section>
+
+        <!-- Staff Table -->
+
+        <section class="panel">
+
+            <div class="panel-header">
+
+                <h2>Employees</h2>
+
+                <button class="add-btn">
+                    + Add Employee
+                </button>
+
+            </div>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Name</th>
+                        <th>Department</th>
+                        <th>Position</th>
+                        <th>Status</th>
+                        <th>Shift</th>
+                        <th>Action</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>Sarah Johnson</td>
+
+                        <td>Housekeeping</td>
+
+                        <td>Supervisor</td>
+
+                        <td>
+                            <span class="status active">
+                                On Duty
+                            </span>
+                        </td>
+
+                        <td>08:00 - 16:00</td>
+
+                        <td>
+                            <button>View</button>
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>David Brown</td>
+
+                        <td>Reception</td>
+
+                        <td>Front Desk</td>
+
+                        <td>
+                            <span class="status leave">
+                                Leave
+                            </span>
+                        </td>
+
+                        <td>-</td>
+
+                        <td>
+                            <button>View</button>
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Emily Wilson</td>
+
+                        <td>Maintenance</td>
+
+                        <td>Technician</td>
+
+                        <td>
+                            <span class="status off">
+                                Off Duty
+                            </span>
+                        </td>
+
+                        <td>18:00 - 02:00</td>
+
+                        <td>
+                            <button>View</button>
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <!-- Lower Grid -->
+
+        <section class="main-grid">
+
+            <section class="panel">
+
+                <div class="panel-header">
+
+                    <h2>Departments</h2>
+
+                </div>
+
+                <ul class="department-list">
+
+                    <li>🏨 Reception — 15 Staff</li>
+                    <li>🧹 Housekeeping — 22 Staff</li>
+                    <li>🍽 Restaurant — 18 Staff</li>
+                    <li>🔧 Maintenance — 10 Staff</li>
+                    <li>🛡 Security — 8 Staff</li>
+                    <li>👔 Management — 11 Staff</li>
+
+                </ul>
+
+            </section>
+
+            <section class="panel">
+
+                <div class="panel-header">
+
+                    <h2>Today's Alerts</h2>
+
+                </div>
+
+                <div class="activity">
+
+                    <div class="activity-item">
+                        Sarah Johnson clocked in.
+                    </div>
+
+                    <div class="activity-item">
+                        David Brown requested leave.
+                    </div>
+
+                    <div class="activity-item">
+                        New employee onboarding scheduled.
+                    </div>
+
+                    <div class="activity-item">
+                        Night shift begins at 18:00.
+                    </div>
+
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="../js/staff.js"></script>
+
+</body>
+</html>

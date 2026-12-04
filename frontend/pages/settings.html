@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HotelSphere | Settings</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/settings.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <h2>HotelSphere</h2>
+            <span>Hotel Management</span>
+
+        </div>
+
+        <nav>
+
+            <a href="dashboard.html">📊 Dashboard</a>
+            <a href="reservations.html">📅 Reservations</a>
+            <a href="guests.html">👤 Guests</a>
+            <a href="rooms.html">🛏 Rooms</a>
+            <a href="housekeeping.html">🧹 Housekeeping</a>
+            <a href="staff.html">👥 Staff</a>
+            <a href="payments.html">💳 Payments</a>
+            <a href="reports.html">📈 Reports</a>
+            <a href="settings.html" class="active">⚙ Settings</a>
+
+            <a href="#" id="logoutBtn">🚪 Logout</a>
+
+        </nav>
+
+    </aside>
+
+    <!-- Content -->
+
+    <main class="content">
+
+        <header class="topbar">
+
+            <div>
+
+                <h1>Hotel Settings</h1>
+
+                <p>
+                    Configure HotelSphere, user accounts, hotel information and integrations.
+                </p>
+
+            </div>
+
+            <div class="top-actions">
+
+                <button class="save-btn">
+
+                    Save Changes
+
+                </button>
+
+                <div class="profile">
+
+                    <div class="avatar">
+
+                        LN
+
+                    </div>
+
+                    <div>
+
+                        <h4>Luyanda Naso</h4>
+
+                        <span>Administrator</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- Hotel Information -->
+
+        <section class="panel">
+
+            <h2>Hotel Information</h2>
+
+            <div class="settings-grid">
+
+                <input type="text" placeholder="Hotel Name" value="HotelSphere Luxury Hotel">
+
+                <input type="email" placeholder="Email">
+
+                <input type="text" placeholder="Phone Number">
+
+                <input type="text" placeholder="Website">
+
+                <input type="text" placeholder="City">
+
+                <input type="text" placeholder="Country">
+
+            </div>
+
+        </section>
+
+        <!-- Preferences -->
+
+        <section class="panel">
+
+            <h2>System Preferences</h2>
+
+            <div class="toggle-list">
+
+                <label>
+                    <input type="checkbox" checked>
+                    Enable Email Notifications
+                </label>
+
+                <label>
+                    <input type="checkbox" checked>
+                    Enable SMS Notifications
+                </label>
+
+                <label>
+                    <input type="checkbox">
+                    Maintenance Mode
+                </label>
+
+                <label>
+                    <input type="checkbox" checked>
+                    Automatic Daily Backups
+                </label>
+
+                <label>
+                    <input type="checkbox" checked>
+                    Guest Online Check-in
+                </label>
+
+            </div>
+
+        </section>
+
+        <!-- Integrations -->
+
+        <section class="panel">
+
+            <h2>Integrations</h2>
+
+            <div class="integration-grid">
+
+                <div class="integration-card">
+
+                    <h3>💳 Payment Gateway</h3>
+
+                    <p>Not Connected</p>
+
+                    <button>Connect</button>
+
+                </div>
+
+                <div class="integration-card">
+
+                    <h3>📧 Email Service</h3>
+
+                    <p>Ready</p>
+
+                    <button>Configure</button>
+
+                </div>
+
+                <div class="integration-card">
+
+                    <h3>📱 SMS Gateway</h3>
+
+                    <p>Coming Soon</p>
+
+                    <button>Setup</button>
+
+                </div>
+
+                <div class="integration-card">
+
+                    <h3>🔑 Digital Room Keys</h3>
+
+                    <p>Coming Soon</p>
+
+                    <button>Configure</button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Security -->
+
+        <section class="panel">
+
+            <h2>Security</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Setting</th>
+
+                        <th>Status</th>
+
+                        <th>Action</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>Two-Factor Authentication</td>
+
+                        <td>Disabled</td>
+
+                        <td><button>Enable</button></td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Password Policy</td>
+
+                        <td>Strong</td>
+
+                        <td><button>Edit</button></td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>User Roles</td>
+
+                        <td>Configured</td>
+
+                        <td><button>Manage</button></td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>System Backup</td>
+
+                        <td>Daily</td>
+
+                        <td><button>View</button></td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="../js/settings.js"></script>
+
+</body>
+
+</html>

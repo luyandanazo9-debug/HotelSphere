@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HotelSphere Dashboard</title>
+
+    <link rel="stylesheet" href="../css/dashboard.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <div class="logo">
+
+        <h2>🏨 HotelSphere</h2>
+
+        <p>Hotel Management</p>
+
+    </div>
+
+    <nav>
+
+        <a href="dashboard.html" class="active">📊 Dashboard</a>
+
+        <a href="reservations.html">📅 Reservations</a>
+
+        <a href="guests.html">👥 Guests</a>
+
+        <a href="digital-key.html">🔑 Digital Key</a>
+
+        <a href="rooms.html">🛏 Rooms</a>
+
+        <a href="housekeeping.html">🧹 Housekeeping</a>
+
+        <a href="staff.html">👨‍💼 Staff</a>
+
+        <a href="payments.html">💳 Payments</a>
+
+        <a href="reports.html">📈 Reports</a>
+
+        <a href="settings.html">⚙ Settings</a>
+
+    </nav>
+
+    <button id="logoutBtn">Logout</button>
+
+</div>
+
+<div class="main">
+
+    <header class="topbar">
+
+        <div>
+
+            <h1 id="welcome"></h1>
+
+            <p id="role"></p>
+
+        </div>
+
+        <div class="top-right">
+
+            <input
+                type="text"
+                placeholder="Search..."
+                class="search">
+
+            <div class="notification">
+
+                🔔
+
+            </div>
+
+            <div class="profile">
+
+                👤 Admin
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <section class="cards">
+
+        <div class="card">
+
+            <h3>Occupied Rooms</h3>
+
+            <h1>143</h1>
+
+            <span>+4 today</span>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Available Rooms</h3>
+
+            <h1>42</h1>
+
+            <span>Ready to Book</span>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Today's Check-ins</h3>
+
+            <h1>18</h1>
+
+            <span>Expected Guests</span>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Revenue</h3>
+
+            <h1>R248,650</h1>
+
+            <span>This Month</span>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Pending Payments</h3>
+
+            <h1>11</h1>
+
+            <span>Awaiting Payment</span>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Housekeeping</h3>
+
+            <h1>9</h1>
+
+            <span>Rooms in Progress</span>
+
+        </div>
+
+    </section>
+
+    <div class="dashboard-grid">
+
+        <section class="panel">
+
+            <div class="panel-header">
+
+                <h2>Recent Reservations</h2>
+
+                <button>View All</button>
+
+            </div>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Guest</th>
+
+                        <th>Room</th>
+
+                        <th>Status</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>John Smith</td>
+
+                        <td>204</td>
+
+                        <td>
+
+                            <span class="badge success">
+
+                                Checked In
+
+                            </span>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Sarah Jones</td>
+
+                        <td>118</td>
+
+                        <td>
+
+                            <span class="badge warning">
+
+                                Pending
+
+                            </span>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Michael Brown</td>
+
+                        <td>501</td>
+
+                        <td>
+
+                            <span class="badge danger">
+
+                                Checked Out
+
+                            </span>
+
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <section class="panel">
+
+            <div class="panel-header">
+
+                <h2>Today's Activity</h2>
+
+            </div>
+
+            <div class="activity">
+
+                <div class="activity-item">
+
+                    🏨 Room 304 checked in
+
+                </div>
+
+                <div class="activity-item">
+
+                    🧹 Room 215 cleaned
+
+                </div>
+
+                <div class="activity-item">
+
+                    💳 Invoice #1042 paid
+
+                </div>
+
+                <div class="activity-item">
+
+                    ⭐ VIP Guest Arrived
+
+                </div>
+
+                <div class="activity-item">
+
+                    🔧 Maintenance Requested - Room 510
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </div>
+
+</div>
+
+<script src="../js/dashboard.js"></script>
+
+</body>
+
+</html>
